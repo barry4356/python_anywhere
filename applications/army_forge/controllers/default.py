@@ -52,14 +52,18 @@ def index():
 
     #======== Form Submissions ========
     if request.vars.request_id == 'selectArmyBook':
-        session.army_book_name = request.vars.bookSelection
-        session.army_book_json = book_name_to_json_name(request.vars.bookSelection)
-        with open(os.path.join(request.folder, 'private', 'ArmyBooks', session.army_book_json), 'r') as file:
-            session.army_book = json.load(file)
-        session.army_list = {"Units": {}, "ArmyBook": session.army_book_json, "Price": 0, "campaign_filter": False}
-        session.list_name = "None"
-        session.unit_count = get_unit_count(session.army_list.get('Units',[]))
-        session.forceOrgPass=True
+        try:
+            session.army_book_name = request.vars.bookSelection
+            session.army_book_json = request.vars.bookSelection.replace(' ','_') + '.json'
+            with open(os.path.join(request.folder, 'private', 'ArmyBooks', session.army_book_json), 'r') as file:
+                session.army_book = json.load(file)
+            session.army_list = {"Units": {}, "ArmyBook": session.army_book_json, "Price": 0, "campaign_filter": False}
+            session.list_name = "None"
+            session.unit_count = get_unit_count(session.army_list.get('Units',[]))
+            session.forceOrgPass=True
+        except Exception as e:
+            session.flash = generate_error_message('index:selectArmyBook', str(e))
+            initSession_api()
         redirect(URL('index'))
     elif request.vars.request_id == 'AddUnitToList':
         try:

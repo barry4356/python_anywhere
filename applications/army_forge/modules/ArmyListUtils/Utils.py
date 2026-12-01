@@ -15,10 +15,16 @@ def calculate_unit_price(unit):
                 if unit['combined'] and upgrade['unit_level']:
                     #Double the price for combined units with unit-wide upgrades
                     total_price += choice['price']
+    #Units get 25pts more expensive per every 5 XP points (doubled for combined units)
+    if unit['campaign_xp']:
+        level = int(unit['campaign_xp']) // 5
+        total_price += 25 * level
+        if unit['combined']:
+            total_price += 25 * level
     return total_price
 
 '''
-Add an empty/fresh unit to an army list 
+Add an empty/fresh unit to an army list
 (optinally add name/uuid if this unit is based off an existing unit eg. unit list migration)
 '''
 def add_unit_to_list(armyList, armyBook, unittype, unitname='', unit_uuid=None):
