@@ -20,10 +20,12 @@ def listToArmyBook(armyList, armyBook, bookName, overrides=None):
         if overrides and unit["unit_type"] in overrides.keys():
             unittype = overrides[unit["unit_type"]]
         else:
-            unittype = unit["unit_type"]
+            unittype = unit.get("unit_type", "Core Units")
         #Add empty units to our new army list (no campaign XP, no upgrades)
         add_unit_to_list(new_army_list, armyBook, unittype, unitname=unit["name"], unit_uuid=uuid)
         new_unit = new_army_list["Units"][uuid]
+        if 'combined' in unit:
+            new_unit['combined'] = unit['combined']
         #Look at each upgrade and see if they apply to the new Army List; if so, mark the upgrade as selected
         for upgrade in unit["upgrades"]:
             for choice in upgrade["choices"]:
@@ -36,37 +38,37 @@ def listToArmyBook(armyList, armyBook, bookName, overrides=None):
                             if new_choice['name'] == choicename:
                                 new_choice["selected"] = True
         #Copy Campaign XP and check each campaign upgrade to see if they apply to new army list
-        new_unit['campaign_xp'] = unit['campaign_xp']
+        new_unit['campaign_xp'] = unit.get('campaign_xp',0)
         if 'campaign_traits' in unit and 'campaign_traits' in new_unit:
             for trait in unit['campaign_traits']:
-                traitname = trait
+                newtrait = trait
                 if overrides and trait in overrides.keys():
-                    traitname = overrides[trait]
-                if traitname in new_unit['campaign_traits'] and unit['campaign_traits'][traitname]:
-                    new_unit['campaign_traits'][traitname] = True
+                    newtrait = overrides[trait]
+                if newtrait in new_unit['campaign_traits'] and unit['campaign_traits'][trait]:
+                    new_unit['campaign_traits'][newtrait] = True
         if 'campaign_injuries' in unit and 'campaign_injuries' in new_unit:
             for injury in unit['campaign_injuries']:
-                traitname = injury
+                newinjury = injury
                 if overrides and injury in overrides.keys():
-                    traitname = overrides[injury]
-                if traitname in new_unit['campaign_injuries'] and unit['campaign_injuries'][traitname]:
-                    new_unit['campaign_injuries'][traitname] = True
+                    newinjury = overrides[injury]
+                if newinjury in new_unit['campaign_injuries'] and unit['campaign_injuries'][inury]:
+                    new_unit['campaign_injuries'][newinjury] = True
         if 'campaign_talents' in unit and 'campaign_talents' in new_unit:
             for talent in unit['campaign_talents']:
-                traitname = talent
+                newtalent = talent
                 if overrides and talent in overrides.keys():
-                    traitname = overrides[talent]
-                if traitname in new_unit['campaign_talents'] and unit['campaign_talents'][traitname]:
-                    new_unit['campaign_talents'][traitname] = True
+                    newtalent = overrides[talent]
+                if newtalent in new_unit['campaign_talents'] and unit['campaign_talents'][talent]:
+                    new_unit['campaign_talents'][newtalent] = True
         if 'campaign_skillsets' in unit and 'campaign_skillsets' in new_unit:
             for skillset in unit['campaign_skillsets'].keys():
-                for trait in skillset:
-                    traitname = trait
+                for skill in unit['campaign_skillsets'][skillset].keys():
+                    newskill = skill
                     if overrides and trait in overrides.keys():
-                        traitname = overrides[trait]
-                    if traitname in new_unit['campaign_skillsets'][skillset].keys() and unit['campaign_traits'][skillset][traitname]:
-                        new_unit['campaign_skillsets'][skillset][traitname] = True
-        #Calculate List Price
-        new_unit['Price'] = calculate_unit_price(new_unit)
+                        newskill = overrides[skill]
+                    if newskill in new_unit['campaign_skillsets'][skillset].keys() and unit['campaign_traits'][skillset][skill]:
+                        new_unit['campaign_skillsets'][skillset][newskill] = True
+    #Calculate List Price
+    new_army_list['Price'] += calculate_unit_price(new_unit)
 
     return new_army_list

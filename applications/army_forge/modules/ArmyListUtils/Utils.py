@@ -4,7 +4,7 @@ import uuid
 '''
 Calculate the actual cost of a unit (including selected upgrades)
 '''
-def calculate_unit_price(unit):
+def calculate_unit_price(unit, campaignInclude=False):
     total_price = unit["base_points"]
     if unit['combined']:
         total_price += unit['base_points']
@@ -16,7 +16,7 @@ def calculate_unit_price(unit):
                     #Double the price for combined units with unit-wide upgrades
                     total_price += choice['price']
     #Units get 25pts more expensive per every 5 XP points (doubled for combined units)
-    if unit['campaign_xp']:
+    if unit['campaign_xp'] and campaignInclude:
         level = int(unit['campaign_xp']) // 5
         total_price += 25 * level
         if unit['combined']:
@@ -38,28 +38,29 @@ def add_unit_to_list(armyList, armyBook, unittype, unitname='', unit_uuid=None):
     for upgrade in new_unit['upgrades']:
         for choice in upgrade['choices']:
             choice['selected'] = False
-    campaign_skills = armyBook.get('CampaignSkills',[])
-    unit_campaign_traits = {}
-    for trait in campaign_skills['Traits']:
-        unit_campaign_traits[trait] = False
-    new_unit['campaign_xp'] = 0
-    new_unit['campaign_traits'] = unit_campaign_traits
-    if 'Hero' in new_unit['perks']:
-        campaign_skillsets = {}
-        unit_campaign_injuries = {}
-        unit_campaign_talents = {}
-        for skillset in campaign_skills['SkillSets']:
-            campaign_skillset = {}
-            for skill in campaign_skills['SkillSets'][skillset]:
-                campaign_skillset[skill] = False
-            campaign_skillsets[skillset] = campaign_skillset
-        new_unit['campaign_skillsets'] = campaign_skillsets
-        for injury in campaign_skills['Injuries']:
-            unit_campaign_injuries[injury] = False
-        new_unit['campaign_injuries'] = unit_campaign_injuries
-        for talent in campaign_skills['Talents']:
-            unit_campaign_talents[talent] = False
-        new_unit['campaign_talents'] = unit_campaign_talents
+    campaign_skills = armyBook.get('CampaignSkills',{})
+    if campaign_skills:
+        unit_campaign_traits = {}
+        for trait in campaign_skills['Traits']:
+            unit_campaign_traits[trait] = False
+        new_unit['campaign_xp'] = 0
+        new_unit['campaign_traits'] = unit_campaign_traits
+        if 'Hero' in new_unit['perks']:
+            campaign_skillsets = {}
+            unit_campaign_injuries = {}
+            unit_campaign_talents = {}
+            for skillset in campaign_skills['SkillSets']:
+                campaign_skillset = {}
+                for skill in campaign_skills['SkillSets'][skillset]:
+                    campaign_skillset[skill] = False
+                campaign_skillsets[skillset] = campaign_skillset
+            new_unit['campaign_skillsets'] = campaign_skillsets
+            for injury in campaign_skills['Injuries']:
+                unit_campaign_injuries[injury] = False
+            new_unit['campaign_injuries'] = unit_campaign_injuries
+            for talent in campaign_skills['Talents']:
+                unit_campaign_talents[talent] = False
+            new_unit['campaign_talents'] = unit_campaign_talents
     armyList["Units"][unit_uuid] = new_unit
     armyList['Price'] += new_unit['price']
     return armyList
