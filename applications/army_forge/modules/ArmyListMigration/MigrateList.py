@@ -17,10 +17,9 @@ def listToArmyBook(armyList, armyBook, bookName, overrides=None):
     }
     for uuid in armyList["Units"].keys():
         unit = armyList["Units"][uuid]
-        if overrides and unit["unit_type"] in overrides.keys():
+        unittype = unit.get("unit_type", "Core Units")
+        if overrides and unittype in overrides.keys():
             unittype = overrides[unit["unit_type"]]
-        else:
-            unittype = unit.get("unit_type", "Core Units")
         #Add empty units to our new army list (no campaign XP, no upgrades)
         add_unit_to_list(new_army_list, armyBook, unittype, unitname=unit["name"], unit_uuid=uuid)
         new_unit = new_army_list["Units"][uuid]
@@ -51,7 +50,7 @@ def listToArmyBook(armyList, armyBook, bookName, overrides=None):
                 newinjury = injury
                 if overrides and injury in overrides.keys():
                     newinjury = overrides[injury]
-                if newinjury in new_unit['campaign_injuries'] and unit['campaign_injuries'][inury]:
+                if newinjury in new_unit['campaign_injuries'] and unit['campaign_injuries'][injury]:
                     new_unit['campaign_injuries'][newinjury] = True
         if 'campaign_talents' in unit and 'campaign_talents' in new_unit:
             for talent in unit['campaign_talents']:
@@ -66,9 +65,9 @@ def listToArmyBook(armyList, armyBook, bookName, overrides=None):
                     newskill = skill
                     if overrides and trait in overrides.keys():
                         newskill = overrides[skill]
-                    if newskill in new_unit['campaign_skillsets'][skillset].keys() and unit['campaign_traits'][skillset][skill]:
+                    if newskill in new_unit['campaign_skillsets'][skillset].keys() and unit['campaign_skillsets'][skillset][skill]:
                         new_unit['campaign_skillsets'][skillset][newskill] = True
-    #Calculate List Price
-    new_army_list['Price'] += calculate_unit_price(new_unit)
+        #Calculate List Price
+        new_army_list['Price'] += calculate_unit_price(new_unit)
 
     return new_army_list
