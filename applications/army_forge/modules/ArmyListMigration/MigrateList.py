@@ -17,6 +17,8 @@ def listToArmyBook(armyList, armyBook, bookName, overrides=None):
     }
     for uuid in armyList["Units"].keys():
         unit = armyList["Units"][uuid]
+        if 'unit_type' not in unit.keys():
+            continue
         unittype = unit["unit_type"]
         if overrides and unittype in overrides.keys():
             unittype = overrides[unit["unit_type"]]
@@ -32,7 +34,6 @@ def listToArmyBook(armyList, armyBook, bookName, overrides=None):
             new_unit['embedded_in'] = unit['embedded_in']
         if 'embedded_by' in unit.keys():
             new_unit['embedded_by'] = unit['embedded_by']
-        new_unit['campaign_filter'] = unit.get('campaign_filter', False)
         #Look at each upgrade and see if they apply to the new Army List; if so, mark the upgrade as selected
         for upgrade in unit["upgrades"]:
             for choice in upgrade["choices"]:
@@ -84,7 +85,7 @@ def listToArmyBook(armyList, armyBook, bookName, overrides=None):
     for uuid in new_army_list["Units"].keys():
         new_unit = new_army_list["Units"][uuid]
         #Calculate List Price
-        new_unit['price'] = calculate_unit_price(new_unit)
+        new_unit['price'] = calculate_unit_price(new_unit, new_army_list['campaign_filter'])
         new_army_list['Price'] += new_unit['price']
         #Remove embedded links if one of the units didn't make the new list
         if 'embedded_in' in new_unit.keys():
