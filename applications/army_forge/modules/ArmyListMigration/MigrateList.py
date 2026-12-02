@@ -1,5 +1,5 @@
-from ArmyBookUtils.Utils import book_name_to_json_name, add_unit_to_list
-from ArmyListUtils.Utils import calculate_unit_price
+from ArmyBookUtils.Utils import book_name_to_json_name
+from ArmyListUtils.Utils import calculate_unit_price, add_unit_to_list
 
 '''
 Takes an army list and recreates it based on a different army book.
@@ -17,14 +17,22 @@ def listToArmyBook(armyList, armyBook, bookName, overrides=None):
     }
     for uuid in armyList["Units"].keys():
         unit = armyList["Units"][uuid]
-        unittype = unit.get("unit_type", "Core Units")
+        unittype = unit["unit_type"]
         if overrides and unittype in overrides.keys():
             unittype = overrides[unit["unit_type"]]
         #Add empty units to our new army list (no campaign XP, no upgrades)
         add_unit_to_list(new_army_list, armyBook, unittype, unitname=unit["name"], unit_uuid=uuid)
         new_unit = new_army_list["Units"][uuid]
-        if 'combined' in unit:
-            new_unit['combined'] = unit['combined']
+        if 'combined' in unit.keys() and 'combined' in new_unit.keys():
+            if unit['combined'] and new_unit.get('models', 1) > 1:
+                new_unit['combined'] = True
+            else:
+                new_unit['combined'] = False
+        if 'embedded_in' in unit.keys():
+            new_unit['embedded_in'] = unit['embedded_in']
+        if 'embedded_by' in unit.keys():
+            new_unit['embedded_by'] = unit['embedded_by']
+        new_unit['campaign_filter'] = unit.get('campaign_filter', False)
         #Look at each upgrade and see if they apply to the new Army List; if so, mark the upgrade as selected
         for upgrade in unit["upgrades"]:
             for choice in upgrade["choices"]:
@@ -61,13 +69,29 @@ def listToArmyBook(armyList, armyBook, bookName, overrides=None):
                     new_unit['campaign_talents'][newtalent] = True
         if 'campaign_skillsets' in unit and 'campaign_skillsets' in new_unit:
             for skillset in unit['campaign_skillsets'].keys():
+                newskillset = skillset
+                if overrides and skillset in overrides.keys():
+                    newskillset = overrides[skillset]
                 for skill in unit['campaign_skillsets'][skillset].keys():
                     newskill = skill
-                    if overrides and trait in overrides.keys():
+                    if overrides and skill in overrides.keys():
                         newskill = overrides[skill]
-                    if newskill in new_unit['campaign_skillsets'][skillset].keys() and unit['campaign_skillsets'][skillset][skill]:
-                        new_unit['campaign_skillsets'][skillset][newskill] = True
+                    if newskill in new_unit['campaign_skillsets'][newskillset].keys() and unit['campaign_skillsets'][skillset][skill]:
+                        new_unit['campaign_skillsets'][newskillset][newskill] = True
+    #Reset and recalculate list price after upgrading
+    new_army_list['Price'] = 0
+    new_army_list['campaign_filter'] = armyList.get('campaign_filter', False)
+    for uuid in new_army_list["Units"].keys():
+        new_unit = new_army_list["Units"][uuid]
         #Calculate List Price
-        new_army_list['Price'] += calculate_unit_price(new_unit)
+        new_unit['price'] = calculate_unit_price(new_unit)
+        new_army_list['Price'] += new_unit['price']
+        #Remove embedded links if one of the units didn't make the new list
+        if 'embedded_in' in new_unit.keys():
+            if new_unit['embedded_in'] not in new_army_list['Units']:
+                del new_unit['embedded_in']
+        if 'embedded_by' in new_unit.keys():
+                    if new_unit['embedded_by'] not in new_army_list['Units']:
+                        del new_unit['embedded_by']
 
     return new_army_list
