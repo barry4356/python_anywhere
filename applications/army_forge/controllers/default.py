@@ -9,6 +9,7 @@ import html
 import json
 from ArmyBookUtils.Utils import book_name_to_json_name, json_name_to_book_name
 from ArmyListUtils.Utils import calculate_unit_price, add_unit_to_list
+from ArmyListMigration.MigrateList import listToArmyBook
 
 armyData = []
 armyDataFiltered = []
@@ -57,7 +58,7 @@ def index():
             session.army_book_json = request.vars.bookSelection.replace(' ','_') + '.json'
             with open(os.path.join(request.folder, 'private', 'ArmyBooks', session.army_book_json), 'r') as file:
                 session.army_book = json.load(file)
-            session.army_list = {"Units": {}, "ArmyBook": session.army_book_json, "Price": 0, "campaign_filter": False}
+            session.army_list = {"Units": {}, "ArmyBook": session.army_book_json, "Price": 0, "campaign_filter": False, "Revision": session.army_book.get("Revision", 0)}
             session.list_name = "None"
             session.unit_count = get_unit_count(session.army_list.get('Units',[]))
             session.forceOrgPass=True
@@ -136,6 +137,12 @@ def index():
         session.editUnit['unit_key'] = request.vars.heroKey
         session.editUnit['campaign_filter'] = session.army_list.get('campaign_filter')
         redirect(URL('index'))
+    elif request.vars.request_id == 'migrateList':
+      session.army_book_name = request.vars.bookSelection
+      session.army_book_json = request.vars.bookSelection.replace(' ','_') + '.json'
+      with open(os.path.join(request.folder, 'private', 'ArmyBooks', session.army_book_json), 'r') as file:
+        session.army_book = json.load(file)
+      session.army_list = listToArmyBook(session.army_list, session.army_book, request.vars.bookSelection, overrides=None)
 
     return dict()
 
@@ -200,8 +207,13 @@ def updateUpgradedViews():
         session.army_list_upgraded["Units"][unit_key]["upgrades"] = []
 
 def update_unit_xp():
-    #response.flash = request.vars.unitKey
-    session.army_list['Units'][request.vars.unitKey]['campaign_xp'] = request.vars.xp
+    response.flash = request.vars.unitKey
+    unit = session.army_list['Units'][request.vars.unitKey]
+    unit['campaign_xp'] = request.vars.xp
+    updateListCost()
+    session.editUnit = copy.deepcopy(unit)
+    session.editUnit['unit_key'] = request.vars.unitKey
+    session.editUnit['campaign_filter'] = session.army_list.get('campaign_filter')
 
 def switchTab():
     session.current_tab = int(request.vars.myvar)
@@ -329,7 +341,7 @@ def editUnit():
 
 def updateUnitCost(unit_key):
     unit = session.army_list['Units'][unit_key]
-    unit['price'] = calculate_unit_price(unit)
+    unit['price'] = calculate_unit_price(unit, session.army_list.get('campaign_filter', False))
 
 def updateListCost():
     session.army_list['Price'] = 0

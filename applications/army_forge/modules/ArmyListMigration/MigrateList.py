@@ -22,6 +22,8 @@ def listToArmyBook(armyList, armyBook, bookName, overrides=None):
         unittype = unit["unit_type"]
         if overrides and unittype in overrides.keys():
             unittype = overrides[unit["unit_type"]]
+        if unittype not in armyBook["Units"].keys():
+            continue
         #Add empty units to our new army list (no campaign XP, no upgrades)
         add_unit_to_list(new_army_list, armyBook, unittype, unitname=unit["name"], unit_uuid=uuid)
         new_unit = new_army_list["Units"][uuid]
@@ -85,7 +87,7 @@ def listToArmyBook(armyList, armyBook, bookName, overrides=None):
     for uuid in new_army_list["Units"].keys():
         new_unit = new_army_list["Units"][uuid]
         #Calculate List Price
-        new_unit['price'] = calculate_unit_price(new_unit, new_army_list['campaign_filter'])
+        new_unit['price'] = calculate_unit_price(new_unit)
         new_army_list['Price'] += new_unit['price']
         #Remove embedded links if one of the units didn't make the new list
         if 'embedded_in' in new_unit.keys():

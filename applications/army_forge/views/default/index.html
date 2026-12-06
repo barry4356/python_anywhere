@@ -138,6 +138,18 @@
         <input type="checkbox" id="campaignFilter" name="campaignFilter" value="campaignFilter" onchange="ajax('{{=URL('default', 'enable_campaign_filter')}}', [], function(res) {location.reload(true);});" unchecked>
       {{pass}}
     {{pass}}
+    <hr>
+    <form>
+      <h5>Migrate List to Army Book:</h5>
+      {{if session.army_list and session.list_name != "None":}}
+        {{=SELECT(*[OPTION(item, _value=item) for item in session.armyBooks], _name='bookSelection')}}
+        <input type="submit" value="Migrate List" />
+        <input type="hidden" name="request_id" value="migrateList">
+      {{else:}}
+        <div>Nothing to Migrate</div>
+      {{pass}}
+    </form>
+    <br>
   </div>
 {{pass}}
 
