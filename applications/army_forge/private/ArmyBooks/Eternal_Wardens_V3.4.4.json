@@ -1,0 +1,1316 @@
+{
+  "Units": {
+    "Eternal Lord": {
+      "base_points": 120,
+      "quality": 3,
+      "defense": 3,
+      "tough": 6,
+      "weapons": [
+        "Heavy Hand Weapon (A4, AP(Heavy Hand Weapon))"
+      ],
+      "perks": [
+        "Fearless",
+        "Hero"
+      ],
+      "upgrades": [
+        {
+          "section": "Replace Heavy Hand Weapon:",
+          "unit_level": true,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Heavy Great Weapon (A4, AP(4))",
+              "price": 15,
+              "add_weapons": [
+                "Heavy Great Weapon (A4, AP(4))"
+              ],
+              "remove_weapons": [
+                "Heavy Hand Weapon (A4, AP(Heavy Hand Weapon))"
+              ]
+            },
+            {
+              "name": "Heavy Lance (A4, AP(2), Lance)",
+              "price": 20,
+              "add_weapons": [
+                "Heavy Lance (A4, AP(2), Lance)"
+              ],
+              "remove_weapons": [
+                "Heavy Hand Weapon (A4, AP(Heavy Hand Weapon))"
+              ]
+            },
+            {
+              "name": "Meteor Great Hammer (A2, AP(4), Deadly(3))",
+              "price": 30,
+              "add_weapons": [
+                "Meteor Great Hammer (A2, AP(4), Deadly(3))"
+              ],
+              "remove_weapons": [
+                "Heavy Hand Weapon (A4, AP(Heavy Hand Weapon))"
+              ]
+            },
+            {
+              "name": "Dual Heavy Hand Weapons (A8, AP(2))",
+              "price": 40,
+              "add_weapons": [
+                "Dual Heavy Hand Weapons (A8, AP(2))"
+              ],
+              "remove_weapons": [
+                "Heavy Hand Weapon (A4, AP(Heavy Hand Weapon))"
+              ]
+            }
+          ]
+        },
+        {
+          "section": "Upgrade with one:",
+          "unit_level": true,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Destroyer Armor (Defense(1), Slow)",
+              "price": 5,
+              "add_perks": [
+                "Defense(1)",
+                "Slow"
+              ]
+            },
+            {
+              "name": "Beast-Hound Companion (Warning Cry)",
+              "price": 10,
+              "add_perks": [
+                "Warning Cry"
+              ]
+            }
+          ]
+        },
+        {
+          "section": "Upgrade with one:",
+          "unit_level": true,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Relic Warden (Smite)",
+              "price": 20,
+              "add_perks": [
+                "Smite"
+              ]
+            },
+            {
+              "name": "Herald (Celestial Beacon)",
+              "price": 25,
+              "add_perks": [
+                "Celestial Beacon"
+              ]
+            },
+            {
+              "name": "Army Standard Bearer (Fear(3))",
+              "price": 30,
+              "add_perks": [
+                "Fear(3)"
+              ]
+            },
+            {
+              "name": "Heirloom Bearer (Inspire)",
+              "price": 45,
+              "add_perks": [
+                "Inspire"
+              ]
+            }
+          ]
+        },
+        {
+          "section": "Upgrade with one:",
+          "unit_level": true,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Drake (Rending Claws (A1, Rending), Breath Attack, Fast, Tough(3))",
+              "price": 95,
+              "add_weapons": [
+                "Rending Claws (A1, Rending)"
+              ],
+              "add_perks": [
+                "Breath Attack",
+                "Fast"
+              ],
+              "add_tough": 3
+            },
+            {
+              "name": "Dragon (Heavy Claws (A2, AP(1)), Breath Attack, Fear(1), Flying, Tough(3))",
+              "price": 110,
+              "add_weapons": [
+                "Heavy Claws (A2, AP(1))"
+              ],
+              "add_perks": [
+                "Breath Attack",
+                "Fear(1)",
+                "Flying"
+              ],
+              "add_tough": 3
+            },
+            {
+              "name": "Great Dragon (Heavy Claws (A6, AP(1)), Stomp (A4, AP(1)), Breath Attack, Fear(2), Flying, Tough(12))",
+              "price": 365,
+              "add_weapons": [
+                "Heavy Claws (A6, AP(1))",
+                "Stomp (A4, AP(1))"
+              ],
+              "add_perks": [
+                "Breath Attack",
+                "Fear(2)",
+                "Flying"
+              ],
+              "add_tough": 12
+            }
+          ]
+        }
+      ],
+      "models": 1,
+      "height": "",
+      "class": ""
+    },
+    "Warden Knight": {
+      "base_points": 90,
+      "quality": 4,
+      "defense": 4,
+      "tough": 6,
+      "weapons": [
+        "Sword & Staff (A3, AP(Sword & Staff), Poison)"
+      ],
+      "perks": [
+        "Fearless",
+        "Furious",
+        "Hero"
+      ],
+      "upgrades": [
+        {
+          "section": "Replace Sword & Staff:",
+          "unit_level": true,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Heavy Hand Weapon (A4, AP(1))",
+              "price": 5,
+              "add_weapons": [
+                "Heavy Hand Weapon (A4, AP(1))"
+              ],
+              "remove_weapons": [
+                "Sword & Staff (A3, AP(Sword & Staff), Poison)"
+              ]
+            },
+            {
+              "name": "Great Staff (A4, AP(1), Poison)",
+              "price": 10,
+              "add_weapons": [
+                "Great Staff (A4, AP(1), Poison)"
+              ],
+              "remove_weapons": [
+                "Sword & Staff (A3, AP(Sword & Staff), Poison)"
+              ]
+            },
+            {
+              "name": "Heavy Great Weapon (A4, AP(3))",
+              "price": 15,
+              "add_weapons": [
+                "Heavy Great Weapon (A4, AP(3))"
+              ],
+              "remove_weapons": [
+                "Sword & Staff (A3, AP(Sword & Staff), Poison)"
+              ]
+            },
+            {
+              "name": "Dual Heavy Hand Weapons (A8, AP(1))",
+              "price": 30,
+              "add_weapons": [
+                "Dual Heavy Hand Weapons (A8, AP(1))"
+              ],
+              "remove_weapons": [
+                "Sword & Staff (A3, AP(Sword & Staff), Poison)"
+              ]
+            }
+          ]
+        },
+        {
+          "section": "Upgrade with one:",
+          "unit_level": true,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Knight Bow (24\", A4, AP(1))",
+              "price": 45,
+              "add_weapons": [
+                "Knight Bow (24\", A4, AP(1))"
+              ]
+            },
+            {
+              "name": "Great Bow (30\", A1, AP(3), Deadly(3))",
+              "price": 55,
+              "add_weapons": [
+                "Great Bow (30\", A1, AP(3), Deadly(3))"
+              ]
+            }
+          ]
+        },
+        {
+          "section": "Upgrade with one:",
+          "unit_level": true,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Paladin (Empower)",
+              "price": 5,
+              "add_perks": [
+                "Empower"
+              ]
+            },
+            {
+              "name": "Beast-Hound Companion (Warning Cry)",
+              "price": 10,
+              "add_perks": [
+                "Warning Cry"
+              ]
+            },
+            {
+              "name": "Wings (Ambush, Flying)",
+              "price": 25,
+              "add_perks": [
+                "Ambush",
+                "Flying"
+              ]
+            }
+          ]
+        },
+        {
+          "section": "Upgrade with one:",
+          "unit_level": true,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Herald (Celestial Beacon)",
+              "price": 25,
+              "add_perks": [
+                "Celestial Beacon"
+              ]
+            },
+            {
+              "name": "Exorcist (Caster(2))",
+              "price": 40,
+              "add_perks": [
+                "Caster(2)"
+              ]
+            },
+            {
+              "name": "Master Exorcist (Caster(3))",
+              "price": 65,
+              "add_perks": [
+                "Caster(3)"
+              ]
+            },
+            {
+              "name": "Engineer (Artillerist)",
+              "price": 75,
+              "add_perks": [
+                "Artillerist"
+              ]
+            }
+          ]
+        },
+        {
+          "section": "Upgrade with one:",
+          "unit_level": true,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Drake-Lion (Fast, Strider)",
+              "price": 20,
+              "add_perks": [
+                "Fast",
+                "Strider"
+              ]
+            },
+            {
+              "name": "Horned Pegasus (Fast, Flying, Impact(3), Tough(3))",
+              "price": 85,
+              "add_perks": [
+                "Fast",
+                "Flying",
+                "Impact(3)"
+              ],
+              "add_tough": 3
+            },
+            {
+              "name": "Great Gryph (Fast, Impact(4), Scout, Tough(3))",
+              "price": 90,
+              "add_perks": [
+                "Fast",
+                "Impact(4)",
+                "Scout"
+              ],
+              "add_tough": 3
+            }
+          ]
+        }
+      ],
+      "models": 1,
+      "height": "",
+      "class": ""
+    },
+    "Guardian Elite": {
+      "base_points": 45,
+      "quality": 4,
+      "defense": 4,
+      "tough": 3,
+      "weapons": [
+        "Heavy Hand Weapon (A3, AP(Heavy Hand Weapon))"
+      ],
+      "perks": [
+        "Fearless",
+        "Hero"
+      ],
+      "upgrades": [
+        {
+          "section": "Replace Heavy Hand Weapon:",
+          "unit_level": true,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Dual Heavy Hand Weapons (A4, AP(1))",
+              "price": 5,
+              "add_weapons": [
+                "Dual Heavy Hand Weapons (A4, AP(1))"
+              ],
+              "remove_weapons": [
+                "Heavy Hand Weapon (A3, AP(Heavy Hand Weapon))"
+              ]
+            },
+            {
+              "name": "Heavy Halberd (A3, AP(1), Rending)",
+              "price": 5,
+              "add_weapons": [
+                "Heavy Halberd (A3, AP(1), Rending)"
+              ],
+              "remove_weapons": [
+                "Heavy Hand Weapon (A3, AP(Heavy Hand Weapon))"
+              ]
+            },
+            {
+              "name": "Heavy Great Weapon (A3, AP(3))",
+              "price": 10,
+              "add_weapons": [
+                "Heavy Great Weapon (A3, AP(3))"
+              ],
+              "remove_weapons": [
+                "Heavy Hand Weapon (A3, AP(Heavy Hand Weapon))"
+              ]
+            }
+          ]
+        },
+        {
+          "section": "Upgrade with:",
+          "unit_level": true,
+          "type": "CHOOSE_MULTIPLE",
+          "choices": [
+            {
+              "name": "Elite Bow (24\", A3)",
+              "price": 25,
+              "add_weapons": [
+                "Elite Bow (24\", A3)"
+              ]
+            }
+          ]
+        },
+        {
+          "section": "Upgrade with one:",
+          "unit_level": true,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Relic Warden (Smite)",
+              "price": 20,
+              "add_perks": [
+                "Smite"
+              ]
+            },
+            {
+              "name": "Heirloom Bearer (Inspire)",
+              "price": 45,
+              "add_perks": [
+                "Inspire"
+              ]
+            }
+          ]
+        }
+      ],
+      "models": 1,
+      "height": "",
+      "class": ""
+    },
+    "Guardians": {
+      "base_points": 75,
+      "quality": 4,
+      "defense": 4,
+      "weapons": [
+        "5x Heavy Halberd (A1, AP(5x Heavy Halberd), Rending)"
+      ],
+      "perks": [
+        "Fearless"
+      ],
+      "upgrades": [
+        {
+          "section": "Upgrade up to three models with one:",
+          "unit_level": false,
+          "type": "CHOOSE_MULTIPLE",
+          "choices": [
+            {
+              "name": "Sergeant",
+              "price": 5,
+              "add_perks": [
+                "Sergeant"
+              ]
+            },
+            {
+              "name": "Musician",
+              "price": 10,
+              "add_perks": [
+                "Musician"
+              ]
+            },
+            {
+              "name": "Banner",
+              "price": 15,
+              "add_perks": [
+                "Banner"
+              ]
+            }
+          ]
+        },
+        {
+          "section": "Replace all Heavy Halberds:",
+          "unit_level": true,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Heavy Great Weapon (A1, AP(3))",
+              "price": 5,
+              "add_weapons": [
+                "5x Heavy Great Weapon (A1, AP(3))"
+              ],
+              "remove_weapons": [
+                "5x Heavy Halberd (A1, AP(5x Heavy Halberd), Rending)"
+              ]
+            },
+            {
+              "name": "Heavy Spear (A1, AP(1), Counter)",
+              "price": 15,
+              "add_weapons": [
+                "5x Heavy Spear (A1, AP(1), Counter)"
+              ],
+              "remove_weapons": [
+                "5x Heavy Halberd (A1, AP(5x Heavy Halberd), Rending)"
+              ]
+            }
+          ]
+        }
+      ],
+      "models": 5,
+      "height": "",
+      "class": ""
+    },
+    "Wardens": {
+      "base_points": 130,
+      "quality": 4,
+      "defense": 4,
+      "tough": 3,
+      "weapons": [
+        "3x Heavy Hand Weapon (A2, AP(3x Heavy Hand Weapon))"
+      ],
+      "perks": [
+        "Fearless",
+        "Furious"
+      ],
+      "upgrades": [
+        {
+          "section": "Replace all Heavy Hand Weapons:",
+          "unit_level": true,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Dual Heavy Hand Weapons (A4, AP(1))",
+              "price": 45,
+              "add_weapons": [
+                "3x Dual Heavy Hand Weapons (A4, AP(1))"
+              ],
+              "remove_weapons": [
+                "3x Heavy Hand Weapon (A2, AP(3x Heavy Hand Weapon))"
+              ]
+            }
+          ]
+        },
+        {
+          "section": "Replace one Heavy Hand Weapon:",
+          "unit_level": false,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Heavy Great Weapon (A3, AP(3))",
+              "price": 20,
+              "add_weapons": [
+                "Heavy Great Weapon (A3, AP(3))"
+              ],
+              "remove_weapons": [
+                "3x Heavy Hand Weapon (A2, AP(3x Heavy Hand Weapon))"
+              ]
+            }
+          ]
+        }
+      ],
+      "models": 3,
+      "height": "",
+      "class": ""
+    },
+    "Paladins": {
+      "base_points": 130,
+      "quality": 4,
+      "defense": 4,
+      "tough": 3,
+      "weapons": [
+        "3x Sword & Staff (A2, AP(3x Sword & Staff), Poison)"
+      ],
+      "perks": [
+        "Empower",
+        "Fearless"
+      ],
+      "upgrades": [
+        {
+          "section": "Replace all Sword & Staffs:",
+          "unit_level": true,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Hand Weapon (A3)",
+              "price": 10,
+              "add_weapons": [
+                "3x Hand Weapon (A3)"
+              ],
+              "remove_weapons": [
+                "3x Sword & Staff (A2, AP(3x Sword & Staff), Poison)"
+              ]
+            },
+            {
+              "name": "Great Staff (A2, AP(1), Poison)",
+              "price": 10,
+              "add_weapons": [
+                "3x Great Staff (A2, AP(1), Poison)"
+              ],
+              "remove_weapons": [
+                "3x Sword & Staff (A2, AP(3x Sword & Staff), Poison)"
+              ]
+            }
+          ]
+        },
+        {
+          "section": "Replace one Hand Weapon:",
+          "unit_level": false,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Great Weapon (A3, AP(2))",
+              "price": 10,
+              "add_weapons": [
+                "Great Weapon (A3, AP(2))"
+              ],
+              "remove_weapons": [
+                "Hand Weapon"
+              ]
+            }
+          ]
+        },
+        {
+          "section": "Upgrade one model with:",
+          "unit_level": false,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Evocator (Caster(1))",
+              "price": 20,
+              "add_perks": [
+                "Caster(1)"
+              ]
+            }
+          ]
+        }
+      ],
+      "models": 3,
+      "height": "",
+      "class": ""
+    },
+    "Winged Wardens": {
+      "base_points": 145,
+      "quality": 4,
+      "defense": 4,
+      "tough": 3,
+      "weapons": [
+        "3x Heavy Hand Weapon (A2, AP(3x Heavy Hand Weapon))"
+      ],
+      "perks": [
+        "Fearless",
+        "Flying",
+        "Furious"
+      ],
+      "upgrades": [
+        {
+          "section": "Replace all Heavy Hand Weapons:",
+          "unit_level": true,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Javelin (12\", A2, AP(1)), Dagger (A1)",
+              "price": 5,
+              "add_weapons": [
+                "3x Javelin (12\", A2, AP(1))",
+                "3x Dagger (A1)"
+              ],
+              "remove_weapons": [
+                "3x Heavy Hand Weapon (A2, AP(3x Heavy Hand Weapon))"
+              ]
+            },
+            {
+              "name": "Dual Heavy Hand Weapons (A4, AP(1))",
+              "price": 45,
+              "add_weapons": [
+                "3x Dual Heavy Hand Weapons (A4, AP(1))"
+              ],
+              "remove_weapons": [
+                "3x Heavy Hand Weapon (A2, AP(3x Heavy Hand Weapon))"
+              ]
+            }
+          ]
+        },
+        {
+          "section": "Replace one Heavy Hand Weapon:",
+          "unit_level": false,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Heavy Great Weapon (A2, AP(3))",
+              "price": 10,
+              "add_weapons": [
+                "Heavy Great Weapon (A2, AP(3))"
+              ],
+              "remove_weapons": [
+                "3x Heavy Hand Weapon (A2, AP(3x Heavy Hand Weapon))"
+              ]
+            }
+          ]
+        },
+        {
+          "section": "Replace one Javelin:",
+          "unit_level": false,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Storm Trident (12\", A1, AP(2), Deadly(3))",
+              "price": 10,
+              "add_weapons": [
+                "Storm Trident (12\", A1, AP(2), Deadly(3))"
+              ],
+              "remove_weapons": [
+                "Javelin"
+              ]
+            }
+          ]
+        },
+        {
+          "section": "Upgrade all models with:",
+          "unit_level": false,
+          "type": "CHOOSE_MULTIPLE",
+          "choices": [
+            {
+              "name": "Celestial Descent (Ambush)",
+              "price": 20,
+              "add_perks": [
+                "Ambush"
+              ]
+            }
+          ]
+        }
+      ],
+      "models": 3,
+      "height": "",
+      "class": ""
+    },
+    "Praetorians": {
+      "base_points": 240,
+      "quality": 3,
+      "defense": 3,
+      "tough": 3,
+      "weapons": [
+        "3x Axe-Halberd (A3, AP(3x Axe-Halberd), Reliable, Rending)"
+      ],
+      "perks": [
+        "Fearless",
+        "Headtaker"
+      ],
+      "upgrades": [],
+      "models": 3,
+      "height": "",
+      "class": ""
+    },
+    "Eternals": {
+      "base_points": 200,
+      "quality": 3,
+      "defense": 3,
+      "tough": 3,
+      "weapons": [
+        "3x Great Glaive (A3, AP(3x Great Glaive), Rending)"
+      ],
+      "perks": [
+        "Fearless"
+      ],
+      "upgrades": [
+        {
+          "section": "Replace all Great Glaives:",
+          "unit_level": true,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Great Axe (A3, AP(1), Reliable)",
+              "price": 15,
+              "add_weapons": [
+                "3x Great Axe (A3, AP(1), Reliable)"
+              ],
+              "remove_weapons": [
+                "3x Great Glaive (A3, AP(3x Great Glaive), Rending)"
+              ]
+            },
+            {
+              "name": "Great Hammer (A3, AP(3))",
+              "price": 20,
+              "add_weapons": [
+                "3x Great Hammer (A3, AP(3))"
+              ],
+              "remove_weapons": [
+                "3x Great Glaive (A3, AP(3x Great Glaive), Rending)"
+              ]
+            }
+          ]
+        },
+        {
+          "section": "Replace one Great Glaive:",
+          "unit_level": false,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Dual Axes (A4, Reliable)",
+              "price": 5,
+              "add_weapons": [
+                "Dual Axes (A4, Reliable)"
+              ],
+              "remove_weapons": [
+                "3x Great Glaive (A3, AP(3x Great Glaive), Rending)"
+              ]
+            },
+            {
+              "name": "Great Mace (A2, AP(1), Blast(3))",
+              "price": 10,
+              "add_weapons": [
+                "Great Mace (A2, AP(1), Blast(3))"
+              ],
+              "remove_weapons": [
+                "3x Great Glaive (A3, AP(3x Great Glaive), Rending)"
+              ]
+            }
+          ]
+        }
+      ],
+      "models": 3,
+      "height": "",
+      "class": ""
+    },
+    "Destroyers": {
+      "base_points": 240,
+      "quality": 3,
+      "defense": 2,
+      "tough": 3,
+      "weapons": [
+        "3x Meteor Hammer (A4, AP(3x Meteor Hammer))"
+      ],
+      "perks": [
+        "Fearless",
+        "Slow"
+      ],
+      "upgrades": [
+        {
+          "section": "Replace one Meteor Hammer:",
+          "unit_level": false,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Meteor Great Hammer (A2, AP(4), Deadly(3))",
+              "price": 30,
+              "add_weapons": [
+                "Meteor Great Hammer (A2, AP(4), Deadly(3))"
+              ],
+              "remove_weapons": [
+                "3x Meteor Hammer (A4, AP(3x Meteor Hammer))"
+              ]
+            }
+          ]
+        }
+      ],
+      "models": 3,
+      "height": "",
+      "class": ""
+    },
+    "Guardian Archers": {
+      "base_points": 95,
+      "quality": 4,
+      "defense": 4,
+      "weapons": [
+        "5x Hand Weapon (A1, AP(5x Hand Weapon))",
+        "5x Bow (24\", A1, AP(5x Bow))"
+      ],
+      "perks": [
+        "Fearless"
+      ],
+      "upgrades": [],
+      "models": 5,
+      "height": "",
+      "class": ""
+    },
+    "Warden Shooters": {
+      "base_points": 180,
+      "quality": 4,
+      "defense": 4,
+      "tough": 3,
+      "weapons": [
+        "3x Hand Weapon (A2, AP(3x Hand Weapon))",
+        "3x Bow (24\", A2, AP(3x Bow))"
+      ],
+      "perks": [
+        "Fearless"
+      ],
+      "upgrades": [
+        {
+          "section": "Replace all Bows:",
+          "unit_level": true,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Thunder Crossbow (18\", A1, AP(1), Blast(3))",
+              "price": 0,
+              "add_weapons": [
+                "3x Thunder Crossbow (18\", A1, AP(1), Blast(3))"
+              ],
+              "remove_weapons": [
+                "3x Bow (24\", A2, AP(3x Bow))"
+              ]
+            },
+            {
+              "name": "Rapid Heavy Crossbow (24\", A2, AP(1), Rending)",
+              "price": 30,
+              "add_weapons": [
+                "3x Rapid Heavy Crossbow (24\", A2, AP(1), Rending)"
+              ],
+              "remove_weapons": [
+                "3x Bow (24\", A2, AP(3x Bow))"
+              ]
+            },
+            {
+              "name": "Volley Crossbow (12\", A4, AP(1), Rending)",
+              "price": 30,
+              "add_weapons": [
+                "3x Volley Crossbow (12\", A4, AP(1), Rending)"
+              ],
+              "remove_weapons": [
+                "3x Bow (24\", A2, AP(3x Bow))"
+              ]
+            }
+          ]
+        }
+      ],
+      "models": 3,
+      "height": "",
+      "class": ""
+    },
+    "Warden Hunters": {
+      "base_points": 175,
+      "quality": 4,
+      "defense": 4,
+      "tough": 3,
+      "weapons": [
+        "3x Hand Weapon (A2, AP(3x Hand Weapon))",
+        "3x Bolt Pistol (12\", A2, AP(3x Bolt Pistol), Rending)"
+      ],
+      "perks": [
+        "Fearless",
+        "Scout",
+        "Strider"
+      ],
+      "upgrades": [],
+      "models": 3,
+      "height": "",
+      "class": ""
+    },
+    "Warden Marksmen": {
+      "base_points": 220,
+      "quality": 4,
+      "defense": 4,
+      "tough": 3,
+      "weapons": [
+        "3x Hand Weapon (A2, AP(3x Hand Weapon))",
+        "3x Cyclone Crossbow (18\", A3, AP(3x Cyclone Crossbow), Rending)"
+      ],
+      "perks": [
+        "Fearless"
+      ],
+      "upgrades": [
+        {
+          "section": "Replace all Cyclone Crossbows:",
+          "unit_level": true,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Precision Crossbow (24\", A2, AP(3), Rending, Sniper)",
+              "price": 190,
+              "add_weapons": [
+                "3x Precision Crossbow (24\", A2, AP(3), Rending, Sniper)"
+              ],
+              "remove_weapons": [
+                "3x Cyclone Crossbow (18\", A3, AP(3x Cyclone Crossbow), Rending)"
+              ]
+            }
+          ]
+        }
+      ],
+      "models": 3,
+      "height": "",
+      "class": ""
+    },
+    "Hunting Hawks": {
+      "base_points": 120,
+      "quality": 5,
+      "defense": 5,
+      "tough": 3,
+      "weapons": [
+        "3x Rending Claws (A3, AP(3x Rending Claws), Rending)"
+      ],
+      "perks": [
+        "Fast",
+        "Flying"
+      ],
+      "upgrades": [],
+      "models": 3,
+      "height": "",
+      "class": ""
+    },
+    "Beast-Hounds": {
+      "base_points": 145,
+      "quality": 4,
+      "defense": 5,
+      "tough": 3,
+      "weapons": [
+        "3x Vicious Bites (A3, AP(3x Vicious Bites))"
+      ],
+      "perks": [
+        "Fast",
+        "Strider",
+        "Warning Cry"
+      ],
+      "upgrades": [],
+      "models": 3,
+      "height": "",
+      "class": ""
+    },
+    "Gryph Hunters": {
+      "base_points": 175,
+      "quality": 4,
+      "defense": 4,
+      "tough": 3,
+      "weapons": [
+        "3x Hand Weapon (A2, AP(3x Hand Weapon))"
+      ],
+      "perks": [
+        "Fast",
+        "Fearless",
+        "Impact(2)",
+        "Scout"
+      ],
+      "upgrades": [
+        {
+          "section": "Replace all Hand Weapons:",
+          "unit_level": true,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Javelin (12\", A2, AP(1)), Dagger (A1)",
+              "price": 25,
+              "add_weapons": [
+                "3x Javelin (12\", A2, AP(1))",
+                "3x Dagger (A1)"
+              ],
+              "remove_weapons": [
+                "3x Hand Weapon (A2, AP(3x Hand Weapon))"
+              ]
+            },
+            {
+              "name": "Bolt Pistol (12\", A2, Rending), Dagger (A1)",
+              "price": 30,
+              "add_weapons": [
+                "3x Bolt Pistol (12\", A2, Rending)",
+                "3x Dagger (A1)"
+              ],
+              "remove_weapons": [
+                "3x Hand Weapon (A2, AP(3x Hand Weapon))"
+              ]
+            }
+          ]
+        }
+      ],
+      "models": 3,
+      "height": "",
+      "class": ""
+    },
+    "Drake-Lion Paladins": {
+      "base_points": 205,
+      "quality": 4,
+      "defense": 4,
+      "tough": 3,
+      "weapons": [
+        "3x Heavy Claws (A2, AP(3x Heavy Claws))",
+        "3x Sword & Staff (A2, AP(3x Sword & Staff), Poison)"
+      ],
+      "perks": [
+        "Empower",
+        "Fast",
+        "Fearless",
+        "Strider"
+      ],
+      "upgrades": [
+        {
+          "section": "Replace any Sword & Staff:",
+          "unit_level": true,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Great Staff (A2, AP(1), Poison)",
+              "price": 5,
+              "add_weapons": [
+                "Great Staff (A2, AP(1), Poison)"
+              ],
+              "remove_weapons": [
+                "3x Sword & Staff (A2, AP(3x Sword & Staff), Poison)"
+              ]
+            }
+          ]
+        },
+        {
+          "section": "Upgrade one model with:",
+          "unit_level": false,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Evocator (Caster(1))",
+              "price": 20,
+              "add_perks": [
+                "Caster(1)"
+              ]
+            }
+          ]
+        }
+      ],
+      "models": 3,
+      "height": "",
+      "class": ""
+    },
+    "Drake Eternal": {
+      "base_points": 150,
+      "quality": 3,
+      "defense": 3,
+      "tough": 6,
+      "weapons": [
+        "Rending Claws (A1, AP(Rending Claws), Rending)",
+        "Great Glaive (A3, AP(Great Glaive), Rending)"
+      ],
+      "perks": [
+        "Breath Attack",
+        "Fast",
+        "Fearless"
+      ],
+      "upgrades": [
+        {
+          "section": "Replace Great Glaive:",
+          "unit_level": true,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Great Hammer (A3, AP(3))",
+              "price": 5,
+              "add_weapons": [
+                "Great Hammer (A3, AP(3))"
+              ],
+              "remove_weapons": [
+                "Great Glaive (A3, AP(Great Glaive), Rending)"
+              ]
+            },
+            {
+              "name": "Great Axe (A3, AP(1), Reliable)",
+              "price": 5,
+              "add_weapons": [
+                "Great Axe (A3, AP(1), Reliable)"
+              ],
+              "remove_weapons": [
+                "Great Glaive (A3, AP(Great Glaive), Rending)"
+              ]
+            },
+            {
+              "name": "Volley Crossbow (12\", A4, AP(1), Rending), Dagger (A1)",
+              "price": 15,
+              "add_weapons": [
+                "Volley Crossbow (12\", A4, AP(1), Rending)",
+                "Dagger (A1)"
+              ],
+              "remove_weapons": [
+                "Great Glaive (A3, AP(Great Glaive), Rending)"
+              ]
+            }
+          ]
+        }
+      ],
+      "models": 1,
+      "height": "",
+      "class": ""
+    },
+    "Dragon Eternal": {
+      "base_points": 175,
+      "quality": 3,
+      "defense": 3,
+      "tough": 6,
+      "weapons": [
+        "Heavy Claws (A2, AP(Heavy Claws))",
+        "Heavy Great Weapon (A3, AP(Heavy Great Weapon))"
+      ],
+      "perks": [
+        "Breath Attack",
+        "Fear(1)",
+        "Fearless",
+        "Flying"
+      ],
+      "upgrades": [
+        {
+          "section": "Replace Heavy Great Weapon:",
+          "unit_level": true,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Heavy Lance (A3, AP(1), Lance)",
+              "price": 0,
+              "add_weapons": [
+                "Heavy Lance (A3, AP(1), Lance)"
+              ],
+              "remove_weapons": [
+                "Heavy Great Weapon (A3, AP(Heavy Great Weapon))"
+              ]
+            }
+          ]
+        }
+      ],
+      "models": 1,
+      "height": "",
+      "class": ""
+    },
+    "Storm Chariot": {
+      "base_points": 195,
+      "quality": 4,
+      "defense": 3,
+      "tough": 9,
+      "weapons": [
+        "Heavy Claws (A2, AP(Heavy Claws))",
+        "Spear Crew (A4, AP(Spear Crew), Lance)"
+      ],
+      "perks": [
+        "Fast",
+        "Fearless",
+        "Impact(6)"
+      ],
+      "upgrades": [
+        {
+          "section": "Replace Spear Crew:",
+          "unit_level": true,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Bow Crew (18\", A9, AP(1))",
+              "price": 55,
+              "add_weapons": [
+                "Bow Crew (18\", A9, AP(1))"
+              ],
+              "remove_weapons": [
+                "Spear Crew (A4, AP(Spear Crew), Lance)"
+              ]
+            }
+          ]
+        }
+      ],
+      "models": 1,
+      "height": "",
+      "class": ""
+    },
+    "Wardens Artillery": {
+      "base_points": 105,
+      "quality": 4,
+      "defense": 4,
+      "tough": 3,
+      "weapons": [
+        "Crew (A3, AP(Crew))",
+        "Celestial Bolt Ballista (30\", A2, AP(Celestial Bolt Ballista), Deadly(3))"
+      ],
+      "perks": [
+        "Entrenched",
+        "Fearless",
+        "Immobile"
+      ],
+      "upgrades": [
+        {
+          "section": "Replace Celestial Bolt Ballista:",
+          "unit_level": true,
+          "type": "CHOOSE_ONE",
+          "choices": [
+            {
+              "name": "Shock Bolt Ballista (24\", A6, AP(1))",
+              "price": 5,
+              "add_weapons": [
+                "Shock Bolt Ballista (24\", A6, AP(1))"
+              ],
+              "remove_weapons": [
+                "Celestial Bolt Ballista (30\", A2, AP(Celestial Bolt Ballista), Deadly(3))"
+              ]
+            }
+          ]
+        }
+      ],
+      "models": 1,
+      "height": "",
+      "class": ""
+    }
+  },
+  "Keywords": {
+    "Artillerist": "Once per this unit's activation, pick one friendly unit with Entrenched within 6\", which may either immediately shoot or move by up to 6\".",
+    "Breath Attack": "Once per this model's activation, before attacking, roll one die. On a 2+ one enemy unit within 6\" in line of sight takes 1 hit with Blast(3) and AP(1).",
+    "Empower": "When in melee, roll one die and apply one bonus to all models with this rule. On a 1-3 attacks get Rending, on a 4-6 attacks get AP(+1).",
+    "Headtaker": "This model's melee weapons get AP(+2) against units where most models have Tough(3) or higher.",
+    "Inspire": "Once per this unit's activation, before attacking, pick one other friendly unit within 12\", which may move by up to 6\".",
+    "Smite": "Once per this model's activation, before attacking, pick one enemy unit within 18\". That unit must take a morale test, and if failed it takes 3 hits.",
+    "Warning Cry": "Enemy units using Ambush must be set up over 12\" away from this model."
+  },
+  "SpellBooks": {
+    "Eternal Wardens Army Spells": {
+      "Terrify (1)": "Target enemy unit within 18\" gets -1 to hit rolls next time it shoots.",
+      "Thunder (1)": "Target enemy unit within 12\" takes 2 hits with AP(2).",
+      "Star Chains (2)": "Target 2 enemy units within 18\" move -2\" next time they Advance, or -4\" next time they Charge/Rush.",
+      "Lightning (2)": "Target enemy model within 12\" takes 2 hits with AP(4).",
+      "Shock Speed (3)": "Target 2 friendly units within 12\" get AP(+3) next time they charge.",
+      "Storm (3)": "Target 2 enemy units within 12\" take 6 hits each."
+    }
+  },
+  "Revision": 34
+}
