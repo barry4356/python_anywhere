@@ -1300,7 +1300,83 @@
     "Headtaker": "This model's melee weapons get AP(+2) against units where most models have Tough(3) or higher.",
     "Inspire": "Once per this unit's activation, before attacking, pick one other friendly unit within 12\", which may move by up to 6\".",
     "Smite": "Once per this model's activation, before attacking, pick one enemy unit within 18\". That unit must take a morale test, and if failed it takes 3 hits.",
-    "Warning Cry": "Enemy units using Ambush must be set up over 12\" away from this model."
+    "Warning Cry": "Enemy units using Ambush must be set up over 12\" away from this model.",
+    "Ambush": "May be set aside before deployment. At the start of any round after the first, may be deployed anywhere over 9\" away from enemy units. Players alternate in placing Ambushers, starting with the player that activates next. Units that deploy via Ambush can't seize or contest objective markers on the round they deploy.",
+    "AP(X)": "Targets get -X to Defense rolls when blocking hits from weapons with this special rule.",
+    "Blast(X)": "Ignores cover, and after resolving other special rules, each hit is multiplied by X, where X is up to as many hits as models in the target unit.",
+    "Caster(X)": "Gets X spell tokens at the start of each round, but can't hold more than 6 tokens at once. At any point before attacking, spend as many tokens as the spell's value to try casting one or more spells (only one try per spell). Roll one die, on 4+ resolve the effect on a target in line of sight. Models within 18\" in line of sight of the caster's unit may spend any number of spell tokens at the same time before rolling, to give the caster +1/-1 to the roll per token.",
+    "Counter": "Strikes first with this weapon when charged, and the charging unit gets -1 total Impact rolls per model with Counter.",
+    "Deadly(X)": "Assign each wound to one model, and multiply it by X. Hits from Deadly must be resolved first, and these wounds don't carry over to other models if the original target is killed.",
+    "Entrenched": "Enemies get -2 to hit when shooting at models with this special rule from over 9\" away, as long as the Entrenched model hasn't moved since the beginning of its last activation.",
+    "Fast": "Models with this special rule move +2\" when using Advance and +4\" when using Rush/Charge.",
+    "Fear(X)": "This model counts as having dealt +X wounds when checking who won melee.",
+    "Fearless": "Whenever a unit where most models have this rule fails a morale test, roll one die. On a 4+ it counts as passed instead.",
+    "Flying": "Models with this special rule may move through units and terrain, and ignore terrain effects whilst moving.",
+    "Furious": "When charging, unmodified rolls of 6 to hit in melee deal one extra hit (only the original hit counts as a 6 for special rules).",
+    "Hero": "Heroes with up to Tough(6) may deploy as part of one multi model unit without another Hero. The hero may take morale tests on behalf of the unit, but must use the unit's Defense until all other models have been killed.",
+    "Immobile": "Models with this special rule may only use Hold actions.",
+    "Impact(X)": "Roll X dice when attacking after charging, unless fatigued. For each 2+ the target takes one hit.",
+    "Indirect": "Gets -1 to hit rolls when shooting after moving. May target enemies that are not in line of sight as if in line of sight, and ignores cover from sight obstructions.",
+    "Lance": "When charging, gets +1 to hit rolls and AP(+1) in melee.",
+    "Limited": "Weapons with this rule may only be used once per game.",
+    "Poison": "This weapon ignores Regeneration, and the target must re-roll unmodified Defense rolls of 6 when blocking hits.",
+    "Regeneration": "When taking a wound, roll one die. On a 5+ it is ignored.",
+    "Relentless": "When using Hold actions and shooting, unmodified rolls of 6 to hit deal one extra hit (only the original hit counts as a 6 for special rules).",
+    "Reliable": "Models attacks at Quality 2+ with this weapon.",
+    "Rending": "This weapon ignores Regeneration, and unmodified rolls of 6 to hit get AP(4).",
+    "Scout": "May be set aside before deployment. After all other units are deployed, must be deployed and may then be placed anywhere within 12\" of their position. Players alternate in placing Scout units, starting with the player that activates next.",
+    "Slow": "Models with this special rule move -2\" when using Advance, and -4\" when using Rush/Charge.",
+    "Sniper": "Shoots at Quality 2+, and each model with Sniper may pick any model in the target unit as its individual target, which is resolved as if it was a unit of 1. Sniper weapon shooting must be resolved before other weapons.",
+    "Stealth": "Enemies get -1 to hit rolls when shooting at units where all models have this rule from over 9\" away.",
+    "Strider": "May ignore the effects of difficult terrain when moving.",
+    "Tough(X)": "This model must take X wounds before being killed. If a model with tough joins a unit without it, then it is removed last when the unit takes wounds. Note that you must continue to put wounds on the tough model with most wounds in the unit until it is killed, before starting to put them on the next tough model (heroes must be assigned wounds last).",
+    "Transport(X)": "May transport up to X models or Heroes with up to Tough(6), and non-Heroes with up to Tough(3) which occupy 3 spaces each. Transports may deploy with units inside, and units may enter/exit by using any move action, but must stay fully within 6\" of it when exiting. When a transport is destroyed, units inside must take a dangerous terrain test, are Shaken, and must be placed fully within 6\" of the transport before removal.",
+    "Dead": "Remove the unit from your army sheet.",
+    "Recovered": "Unit recovers and may be used without penalties.",
+    "Chest Wound": "Gets -1 to rolls when blocking hits.",
+    "Blinded Eye": "Gets -1 to rolls when shooting.",
+    "Arm Injury": "Gets -1 to rolls when in melee.",
+    "Traumatized": "Gets -1 to rolls when taking morale tests.",
+    "Smashed Leg": "Moves -1\" on advance and -2\" on rush and charge actions.",
+    "Natural Talent": "The hero recovers and gets +1 XP.",
+    "Motivated": "Always passes the first morale test of the match.",
+    "Crazed": "Gets +1 attack in melee when charging.",
+    "Bitter Rivalry": "Gets +1 to hit against enemy heroes.",
+    "Horrible Scars": "Enemy units get -1 to hit when in melee against the hero.",
+    "Toughened": "Gets Tough(+1).",
+    "Agile": "Moves +1\" on advance and +2\" on rush and charge.",
+    "Headstrong": "Gets +1 to rolls when taking morale tests.",
+    "Specialist": "Gets +1 to rolls in melee or shooting (pick one).",
+    "Resilient": "Gets +1 to rolls when blocking hits.",
+    "Elite": "May re-roll one roll of any kind once per game.",
+    "Fast Learner": "May pick any other trait from the list.",
+    "Captain": "The hero shines as a leader and their men follow with pride.",
+    "Support": "The hero uses powerful tools to buff allies and debuff enemies.",
+    "Fighter": "The hero has perfected close combat techniques beyond compare.",
+    "Shooter": "The hero expertly handles all sorts of weapons and equipment.",
+    "Pathfinder": "The hero is a true master at sneaking and collecting intel.",
+    "Healer": "The hero mends and protects allies from terrible injuries with ease.",
+    "Leader": "Friendly units within 6\" of the Hero get +1 to morale test rolls.",
+    "Instigator": "Friendly units that activate within 6\" of the Hero get +1 to hit when in melee.",
+    "Tactician": "Friendly units that activate within 6\" of the Hero get +1 to hit when shooting.",
+    "Vanguard": "Friendly units that activate within 6\" move +4\" when using Charge actions.",
+    "Scavenger": "Friendly units that activate within 6\" of the Hero get +6\" range when shooting.",
+    "Mastermind": "Enemy units within 6\" of the Hero get -1 Defense.",
+    "Duellist": "Enemy units get -1 in melee against the hero.",
+    "Fanatic": "The hero gets +1 attack when in melee.",
+    "Berserker": "Enemies get -1 to morale test rolls when in melee with the hero.",
+    "Hunter": "The hero may shoot even after rush actions.",
+    "Destroyer": "The hero gets AP(+1) when shooting.",
+    "Suppressor": "Enemies that are shot at by the hero get -1 to hit when shooting until the end of the round.",
+    "Runner": "The hero always moves +2\" (even in terrain).",
+    "Prowler": "Enemy units further than 12\" get -1 to hit rolls when shooting at the hero.",
+    "Climber": "The hero ignores difficult terrain effects.",
+    "Chemist": "Friendly units within 6\" of the Hero get +1 to morale tests when in melee.",
+    "Herbalist": "Friendly units within 6\" may ignore wounds on a roll of 6+.",
+    "Warden": "When the hero is activated all friendly units within 6\" of the hero stop being shaken.",
+    "Sergeant": "This model gets +1 to hit rolls.",
+    "Musician": "This model and its unit move by +1\" when taking move actions.",
+    "Banner": "This model and its unit get +1 to morale test rolls."
   },
   "SpellBooks": {
     "Eternal Wardens Army Spells": {
@@ -1311,6 +1387,64 @@
       "Shock Speed (3)": "Target 2 friendly units within 12\" get AP(+3) next time they charge.",
       "Storm (3)": "Target 2 enemy units within 12\" take 6 hits each."
     }
+  },
+  "CampaignSkills": {
+    "Traits": [
+      "Fast Learner",
+      "Agile",
+      "Resilient",
+      "Specialist",
+      "Headstrong",
+      "Elite"
+    ],
+    "SkillSets": {
+      "Shooter": [
+        "Suppressor",
+        "Hunter",
+        "Destroyer"
+      ],
+      "Fighter": [
+        "Berserker",
+        "Fanatic",
+        "Duelist"
+      ],
+      "Captain": [
+        "Tactician",
+        "Leader",
+        "Instigator"
+      ],
+      "Pathfinder": [
+        "Climber",
+        "Runner",
+        "Prowler"
+      ],
+      "Support": [
+        "Mastermind",
+        "Vanguard",
+        "Scavenger"
+      ],
+      "Healer": [
+        "Herbalist",
+        "Warden",
+        "Chemist"
+      ]
+    },
+    "Injuries": [
+      "Blinded Eye",
+      "Arm Injury",
+      "Dead",
+      "Smashed Leg",
+      "Traumatized",
+      "Chest Wound"
+    ],
+    "Talents": [
+      "Natural Talent",
+      "Bitter Rivalry",
+      "Motivated",
+      "Crazed",
+      "Toughened",
+      "Horrible Scars"
+    ]
   },
   "Revision": 1
 }
