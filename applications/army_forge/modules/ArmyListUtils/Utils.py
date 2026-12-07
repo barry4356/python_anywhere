@@ -16,7 +16,7 @@ def calculate_unit_price(unit, campaignInclude=False):
                     #Double the price for combined units with unit-wide upgrades
                     total_price += choice['price']
     #Units get 25pts more expensive per every 5 XP points (doubled for combined units)
-    if unit['campaign_xp'] and campaignInclude:
+    if unit.get('campaign_xp') and campaignInclude:
         level = int(unit['campaign_xp']) // 5
         total_price += 25 * level
         if unit['combined']:
