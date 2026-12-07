@@ -128,7 +128,7 @@
     {{pass}}
     <hr>
     <h5>Configure List Settings</h5>
-    {{if not session.army_list or session.list_name == "None" or 'campaign_filter' not in session.army_list:}}
+    {{if not session.army_list or 'campaign_filter' not in session.army_list:}}
       <div>Nothing to Configure</div>
     {{else:}}
       <label for="campaignFilter">Campaign Leveling: </label>
